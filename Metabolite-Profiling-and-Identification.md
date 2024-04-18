@@ -1,0 +1,2 @@
+Creative Bioarray provides comprehensive services for full MS and information-related MS/MS scanning using liquid chromatography-high resolution mass spectrometry (LC-HRMS). Based on this, our customers can study metabolites in serum or other biological samples across species and know the accurate mass shift of metabolites, the corresponding molecular formula, and molecular structure elucidation. [Metabolite Profiling and Identification](https://www.creative-bioarray.com/services/metabolite-profiling-and-identification.htm)
+
